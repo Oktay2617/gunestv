@@ -1910,7 +1910,15 @@
       "name": "Koza Tv",
       "p": "",
       "logo": "https://raw.githubusercontent.com/Oktay2617/gunestv/main/tv_logo/koza.png",
-      "url": "http://45.88.139.156/yt1/koza.m3u8"
+      "url": "https://geil.to/live/play/2273502354"
+        "urls": [
+        "https://geil.to/live/play/2273502354",
+        "http://176.65.153.35:6003/play/a019/index.m3u8",
+        "https://geil.to/live/play/3946938534",
+        "https://geil.to/live/play/1047804470",
+        "https://geil.to/live/play/2273502354",
+        "http://176.65.153.66:6003/play/a01j/index.m3u8",
+      ]
     }
   ]
 }
