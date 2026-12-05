@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "last_updated": "2026-11-20",
+  "version": 10,
+  "last_updated": "2026-12-05",
   "dizipal": {
     "aes_key": "3hPn4uCjTVtfYWcjIcoJQ4cL1WWk1qxXI39egLYOmNv6IblA7eKJz68uU3eLzux1biZLCms0quEjTYniGv5z1JcKbNIsDQFSeIZOBZJz4is6pD7UyWDggWWzTLBQbHcQFpBQdClnuQaMNUHtLHTpzCvZy33p6I7wFBvL4fnXBYH84aUIyWGTRvM2G5cfoNf4705tO2kv",
     "pbkdf2_iterations": 999,
@@ -75,7 +75,8 @@
       "acscdn.com",
       "monetag.com",
       "gemius.pl",
-      "hit.gemius.pl"
+      "hit.gemius.pl",
+      "video.bsky.app"
     ],
     "auto_activate_iframe_hosts": [
       "closeload.filmmakinesi.",
