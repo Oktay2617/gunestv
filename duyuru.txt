@@ -1,7 +1,2 @@
-Merhaba,
-
-Malesef haksız bir telif suçlaması ile uğraşmaktayız. Kullanıcıların yapmış olduğu listeler ile uygulamamız ilişkilendirilmeye çalışıldı, bunun için bazı güvenlik önlemleri almamız gerekti.
-
-Uygulamamızda kullanıcı geribildirimleri ile güncellemeler tamamlanmış, daha güçlü bir yapı, yenilenen arayüz ve bir çok yeni özellik ile güncellemeyi google playe ilettik, kısa bir sürede yayınlanmasını bekliyoruz. Güncelleme gelince duyuru ve bildirim gelecektir.
-
-İyi kullanımlar dilerim.
+Güneş Tv 5.6 Günecellemesine Erken Erişim Fırsatı
+Merhaba, Abonelere özel 5.6 güncellemesine erken erişim açılmıştır. Güneş Tv ayarlar kısmından erken erişim butonuna tıklayıp gerekli adımları izleyerek 5.6 güncellemesini yapabilirsiniz. Kasma problemi giderildi, Akılla uzaktan kumanda - Web sitelerini listeleme özelliği ve Yapay zeka ile anlık alt yazı çevirisi özelliklerini kullanabilirsiniz. Not: eğer sorun yaşarsanız var olan uygulamayı silip sıfırdan yüklemeniz sorunları çözecektir.
